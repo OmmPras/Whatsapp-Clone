@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Clone-2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="sidebar">
+            <h2>Chats</h2>
+            <div class="chat-list">
+                <div class="chat">John Doe</div>
+                <div class="chat">jane Smith</div>
+                <div class="chat">Group Chat</div>
+            </div>
+            <div class="chat-window">
+                <div class="chat-header">John Doe</div>
+                <div class="chat-body" id="chatBody">
+                    <!-- Messages will appear here -->
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="messageInput" placeholder="Type a message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
